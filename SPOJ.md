@@ -1,0 +1,1 @@
+[SPOJ](http://pl.spoj.com/)
